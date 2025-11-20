@@ -8,7 +8,7 @@
 
 ## 2. Interaction Flow (동작 흐름)
 
-![Call Flow](call_flo.png)
+![Call Flow](call_flow.png)
 
 ## 3. 커뮤니케이션 프로토콜 (cpu_ai_stats)
 
