@@ -6,7 +6,7 @@
 
 커널은 call_usermodehelper() 를 UMH_WAIT_PROC 모드로 실행하며, 헬퍼 프로세스가 종료될 때까지 완전히 blocking 상태로 대기한다.
 
-## 2. Interaction Flow (동작 흐름)
+## 2. Interaction Flow
 
 ![Call Flow](call_flow.png)
 
@@ -22,7 +22,7 @@
 - ai_comment (char[]): 분석 코멘트
 
 
-## 4. 배포 절차 (Deployment Guide)
+## 4. 배포 절차
 
 ### 4.1 커널 설정
 
@@ -93,7 +93,7 @@
 
 ---
 
-## 6. 향후 계획 (Future Roadmap)
+## 6. 향후 계획
 
 - AI가 제안한 CPU 힌트를 커널이 직접 스케줄러에 반영
 - 과부하 시 자동 affinity 조정
